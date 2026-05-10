@@ -217,7 +217,7 @@ $str = <<<TEXT
 [size=10 color=#ccc center]123131231
 TEXT;
 $box = BoxNode::parse($str);
-dd($box);
+dr($box);
 
 
 $img = __DIR__.'/assets/images/banner.jpg';
