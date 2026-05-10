@@ -7,7 +7,7 @@ use Zodream\Image\Base\Box;
 use Zodream\Image\Base\BoxInterface;
 
 abstract class AbstractImage implements ImageAdapter {
-    const array ALLOW_TYPES = array(
+    const ALLOW_TYPES = array(
         'jpeg' => array(
             'jpg',
             'jpeg',
