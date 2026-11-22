@@ -726,7 +726,7 @@ class Gd extends AbstractImage implements ImageAdapter {
 
     public function converterToColor(mixed $color): mixed {
         $color = Colors::converter(...func_get_args());
-        if (is_integer($color)) {
+        if (is_int($color)) {
             return $color;
         }
         return imagecolorallocate($this->resource, (int)$color[0], (int)$color[1], (int)$color[2]);
